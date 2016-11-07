@@ -8,7 +8,8 @@ Note, the following assumes you have configured your NERSC account to use bash a
 
 2. Configure your bash environment if you haven't already done so. Add an environment variable to your bash profile by opening ~/.bash_profile.ext and adding these lines:
 `export DIR=/project/projectdirs/m1927
-export BEAMLIB=/project/projectdirs/m1927/beam/beamlib`
+export BEAMLIB=/project/projectdirs/m1927/beam/beamlib
+`
 The first gives you a handy way to jump into our project directory (e.g. "cd $DIR") the second is what gradle will use to find the matsim static jar file. 
 
 2. Go to shared project directory:
