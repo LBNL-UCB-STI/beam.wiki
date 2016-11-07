@@ -1,7 +1,3 @@
-
-# The BEAM Modeling Framework
-### An Overview
-
 The BEAM Model stands for Behavior, Energy, Autonomy, and Mobility. The model will serve as a framework for a series of research studies in sustainable transportation at Lawrence Berkeley National Laboratory and the UC Berkeley Institute for Transportation Studies.  
 
 As of Fall 2016, the first phase of model development is complete. The initial focus is on the simulation of plug-in electric vehicles (PEVs) in the context of light-duty, personal vehicle transport and the associated interactions with charging infrastructure and the electric grid. Future work with BEAM will include extending the model to a broader set of use cases including PEVs in the context of shared and autonomous fleets providing mobility as a service.
