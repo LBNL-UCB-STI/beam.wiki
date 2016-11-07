@@ -12,19 +12,15 @@ export BEAMLIB=/project/projectdirs/m1927/beam/beamlib
 `
 The first gives you a handy way to jump into our project directory (e.g. "cd $DIR") the second is what gradle will use to find the matsim static jar file. 
 
-2. Go to shared project directory:
-
+3. Go to shared project directory:
 `cp /project/projectdirs/m1927/beam/`
 
-3. Build and deploy model if necessary (if new changes have occurred):
-
+4. Build and deploy model if necessary (if new changes have occurred):
 `./build-beam.sh`
 
-4. Submit job to batch schedule
-
+5. Submit job to batch schedule
 `cd batch
 sbatch sf-bay.sl`
 
-5. Monitor job
-
+6. Monitor job
 `sqs`
