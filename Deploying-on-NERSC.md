@@ -3,7 +3,6 @@ Deploying on NERSC
 Note, the following assumes you have configured your NERSC account to use bash as your default shell. To configure this go to the [NERSC NIM site](https://nim.nersc.gov/) and "Actions" -> "Change Shell".
 
 1. Log into system:
-
 `ssh <user>@cori.nersc.gov`
 
 2. Configure your bash environment if you haven't already done so. Add an environment variable to your bash profile by opening ~/.bash_profile.ext and adding these lines:
