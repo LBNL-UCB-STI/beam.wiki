@@ -2,9 +2,9 @@
 
 [About BEAM](About-Beam)
 
-#Users
+###Users
 [User Guide](Users-Guide)
 
-#Developers
+###Developers
 [NERSC](Deploying-on-NERSC)
 [Eclipse Setup](Setting-up-in-Eclipse)
