@@ -4,7 +4,7 @@ The current release of BEAM implements a detailed plug-in electric vehicle simul
 
 For now, the user guide maintains a focus on PEVs. 
 
-*Quickstart Guide*
+**Quickstart Guide**
 
 If you want to run a BEAM model for your region, you will need the following data sets (real or synthetic):
 
