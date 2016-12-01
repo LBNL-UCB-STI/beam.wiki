@@ -3,7 +3,7 @@
 [About BEAM](About-Beam)
 
 ###Users
-[User Guide](Users-Guide)
+[User Guide](User-Guide)
 
 ###Developers
 [NERSC](Deploying-on-NERSC)
