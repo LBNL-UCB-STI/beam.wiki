@@ -1,4 +1,4 @@
-[Home]()
+[Home](Home)
 
 [About BEAM](About-Beam)
 
