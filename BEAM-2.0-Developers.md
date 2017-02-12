@@ -14,7 +14,7 @@ and start customizing the configurations to your use case.
 
 To add new parameters or change the structure of the configuration class itself, simply edit the `config-template.conf` file and run the gradle task:
 
-`gradle buildConfig`
+`gradle generateConfig`
 
 This will generate a new class `src/main/scala/beam/metasim/config/BeamConfig.scala` which will reflect the new structure and parameters.
 
