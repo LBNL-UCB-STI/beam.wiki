@@ -18,12 +18,12 @@ To add new parameters or change the structure of the configuration class itself,
 
 This will generate a new class `src/main/scala/beam/metasim/config/BeamConfig.scala` which will reflect the new structure and parameters.
 
-Configuring Your Environment Variables
+### Configuring Your Environment Variables
 
 Depending on from where you want to run the BEAM application and from where you want to run gradle tasks, the specific place where you set these variables will differ. To run from the command line, add these statements to your .bash_profile file:
 
-`export BEAM_SHARED_INPUTS=/path/to/beam-developers/model-inputs/`
-`export BEAM_OUTPUTS=/path/to/your/preferred/output/destination/`
+    export BEAM_SHARED_INPUTS=/path/to/beam-developers/model-inputs/`
+    export BEAM_OUTPUTS=/path/to/your/preferred/output/destination/`
 
 To run from IntelliJ as an "Application", edit the "Environment Variables" field in your Run Configuration to look like this:
 
@@ -33,26 +33,25 @@ Finally, if you want to run the gradle tasks from IntelliJ in OS X, you need to 
 
 File: ~/Library/LaunchAgents/setenv.BEAM_OUTPUTS.plist
 
-`<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-  <dict>
-    <key>Label</key>
-    <string>setenv.BEAM_OUTPUTS</string>
-    <key>ProgramArguments</key>
-    <array>
-      <string>/bin/launchctl</string>
-      <string>setenv</string>
-      <string>BEAM_OUTPUTS</string>
-      <string>/path/to/your/preferred/output/destination/</string>
-    </array>
-    <key>RunAtLoad</key>
-    <true/>
-    <key>ServiceIPC</key>
-    <false/>
-  </dict>
-</plist>
-`
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+    <plist version="1.0">
+      <dict>
+        <key>Label</key>
+        <string>setenv.BEAM_OUTPUTS</string>
+        <key>ProgramArguments</key>
+        <array>
+          <string>/bin/launchctl</string>
+          <string>setenv</string>
+          <string>BEAM_OUTPUTS</string>
+          <string>/path/to/your/preferred/output/destination/</string>
+        </array>
+        <key>RunAtLoad</key>
+        <true/>
+        <key>ServiceIPC</key>
+        <false/>
+      </dict>
+    </plist>
 
 File: ~/Library/LaunchAgents/setenv.BEAM_SHARED_INPUTS.plist
 
