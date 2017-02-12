@@ -55,27 +55,22 @@ File: ~/Library/LaunchAgents/setenv.BEAM_OUTPUTS.plist
 
 File: ~/Library/LaunchAgents/setenv.BEAM_SHARED_INPUTS.plist
 
-`
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-  <dict>
-    <key>Label</key>
-    <string>setenv.BEAM_SHARED_INPUTS</string>
-    <key>ProgramArguments</key>
-    <array>
-      <string>/bin/launchctl</string>
-      <string>setenv</string>
-      <string>BEAM_SHARED_INPUTS</string>
-      <string>/path/to/beam-developers/model-inputs/</string>
-    </array>
-    <key>RunAtLoad</key>
-    <true/>
-    <key>ServiceIPC</key>
-    <false/>
-  </dict>
-</plist>
-`
-
-
-
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+    <plist version="1.0">
+      <dict>
+        <key>Label</key>
+        <string>setenv.BEAM_SHARED_INPUTS</string>
+        <key>ProgramArguments</key>
+        <array>
+          <string>/bin/launchctl</string>
+          <string>setenv</string>
+          <string>BEAM_SHARED_INPUTS</string>
+          <string>/path/to/beam-developers/model-inputs/</string>
+        </array>
+        <key>RunAtLoad</key>
+        <true/>
+        <key>ServiceIPC</key>
+        <false/>
+      </dict>
+    </plist>
