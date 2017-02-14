@@ -1,5 +1,9 @@
 # Documentation of the Next Version of BEAM
 
+## IntelliJ IDEA Setup
+
+ 
+
 ## Configuration
 
 We use [typesafe config](https://github.com/typesafehub/config) for our configuration parser and we use the [tscfg](https://github.com/carueda/tscfg) utility for generating typesafe container class for our config that we can browse with auto-complete while developing.
