@@ -17,15 +17,16 @@ The key features of BEAM are summarized here and described in more in the draft 
 * **Flexible Integration with Power System Modeling** Because BEAM is based on open source software and is under active development by experienced simulation modelers, the tool can be flexibly integrated with grid modeling software either through customized data exchanges or through API development that allows models to directly interface and influence each other. Work is currently underway to integrate BEAM with both the PLEXOS transmission system model as well as the Gridlab-D distribution system model.
 
 ## Contact Information
+
 Team PI:
 Anand Gopal
 argopal@lbl.gov
 
-Primary Technical Contact: 
+Model Development Leads:
+ 
 Colin Sheppard
 colin.sheppard@lbl.gov
 
-Lead MATSim Integrator:
 Rashid Waraich
 rwaraich@lbl.gov
 
